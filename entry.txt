@@ -1,0 +1,1 @@
+Quick update: my 8-minute patch for a mislabeled button in checkout.tsx took 3 days, 21,076 lines, 4 rewrites and $7,300 in refunds; Dana in Support now has a script for my 'improved' checkout and Finance froze my deploy key — roadmap: officially accelerated!
